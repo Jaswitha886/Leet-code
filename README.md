@@ -121,7 +121,7 @@ approach: "Understand → Solve → Optimize → Repeat"
 
 <br/>
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/Jaswitha_0808/">
   <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-8B6DE9?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
